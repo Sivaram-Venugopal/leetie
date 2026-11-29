@@ -3,8 +3,8 @@
 // Difficulty: Easy
 // Tags     : Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm
 // Link     : https://leetcode.com/problems/majority-element/
-// Runtime  : 25 ms (beats 5%)
-// Memory   : 57240000 (beats 72%)
+// Runtime  : 26 ms (beats 5%)
+// Memory   : 56836000 (beats 73%)
 // Language : java
 // Copyright: (c) 2026 Sivaram-Venugopal. All rights reserved.
 // Synced by: leetie
