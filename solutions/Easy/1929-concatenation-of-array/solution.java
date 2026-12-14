@@ -4,7 +4,7 @@
 // Tags     : Array, Simulation
 // Link     : https://leetcode.com/problems/concatenation-of-array/
 // Runtime  : 1 ms (beats 98%)
-// Memory   : 46340000 (beats 96%)
+// Memory   : 46640000 (beats 51%)
 // Language : java
 // Copyright: (c) 2026 Sivaram-Venugopal. All rights reserved.
 // Synced by: leetie
