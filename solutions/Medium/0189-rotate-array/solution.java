@@ -3,8 +3,8 @@
 // Difficulty: Medium
 // Tags     : Array, Math, Two Pointers
 // Link     : https://leetcode.com/problems/rotate-array/
-// Runtime  : 5 ms (beats 81%)
-// Memory   : 268400000 (beats 56%)
+// Runtime  : 5 ms (beats 99%)
+// Memory   : 268064000 (beats 72%)
 // Language : java
 // Copyright: (c) 2026 Sivaram-Venugopal. All rights reserved.
 // Synced by: leetie
@@ -13,7 +13,7 @@
 class Solution {
     public void rotate(int[] nums, int k) {
         k %= nums.length;
-        if (k == 0) return;
+        if(k==0) return;
         int left = 0;
         int right = nums.length - k-1 ;
         int nextLeft = right + 1;
