@@ -3,8 +3,8 @@
 // Difficulty: Easy
 // Tags     : Two Pointers, String
 // Link     : https://leetcode.com/problems/merge-strings-alternately/
-// Runtime  : 1 ms (beats 98%)
-// Memory   : 42520000 (beats 73%)
+// Runtime  : 0 ms (beats 0%)
+// Memory   : 41848000 (beats 0%)
 // Language : java
 // Copyright: (c) 2026 Sivaram-Venugopal. All rights reserved.
 // Synced by: leetie
@@ -13,8 +13,9 @@
 class Solution {
     public String mergeAlternately(String word1, String word2) {
         StringBuilder res = new StringBuilder();
-        int i=0 , j=0;
-        while(i < word1.length() && i < word2.length()){
+        int i = 0;
+        int j =0;
+        while(i < word1.length() && j < word2.length()){
             res.append(word1.charAt(i));
             res.append(word2.charAt(j));
             i++;
