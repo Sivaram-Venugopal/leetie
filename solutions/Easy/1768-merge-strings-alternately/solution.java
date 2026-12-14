@@ -3,8 +3,8 @@
 // Difficulty: Easy
 // Tags     : Two Pointers, String
 // Link     : https://leetcode.com/problems/merge-strings-alternately/
-// Runtime  : 0 ms (beats 0%)
-// Memory   : 41848000 (beats 0%)
+// Runtime  : 1 ms (beats 98%)
+// Memory   : 42684000 (beats 44%)
 // Language : java
 // Copyright: (c) 2026 Sivaram-Venugopal. All rights reserved.
 // Synced by: leetie
